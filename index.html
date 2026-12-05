@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy 31st, our beloved sister</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Dancing+Script:wght@600&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff3f7;--bg2:#ffe3ec;--card:#fff;--ink:#5a1f3a;--soft:#9b5473;--pink:#ff7aa8;--berry:#d6336c;--line:#ffc2d6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1220;--bg2:#3a1a2e;--card:#43213a;--ink:#ffe4ee;--soft:#e6a9c3;--pink:#ff8db4;--berry:#ff9fc0;--line:#6b3659;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2a1220;--bg2:#3a1a2e;--card:#43213a;--ink:#ffe4ee;--soft:#e6a9c3;--pink:#ff8db4;--berry:#ff9fc0;--line:#6b3659;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Nunito,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;line-height:1.1;margin:0}
+.script{font-family:'Dancing Script','Brush Script MT',cursive}
+section{padding:80px 20px;max-width:1050px;margin:auto;position:relative}
+h2{font-size:clamp(2.2rem,6vw,3.6rem);text-align:center;font-style:italic}
+.sub{text-align:center;color:var(--soft);max-width:520px;margin:10px auto 40px}
+svg.i{width:1em;height:1em;fill:currentColor;vertical-align:-.12em}
+/* hero */
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 50% 30%,var(--bg2),var(--bg) 70%);max-width:none;overflow:hidden}
+.hero .in{position:relative;z-index:2;padding:20px}
+.hero .hi{font-size:1.9rem;color:var(--berry)}
+.big{font-size:clamp(7rem,30vw,16rem);font-style:italic;background:linear-gradient(160deg,#ff9cc0,var(--berry));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:.9;animation:beat 2.4s ease-in-out infinite}
+@keyframes beat{50%{transform:scale(1.04)}}
+.hero h1{font-size:clamp(1.8rem,6vw,3rem);font-style:italic;margin-top:6px}
+.hero p{color:var(--soft);max-width:480px;margin:14px auto 26px}
+.btn{border:0;background:var(--berry);color:#fff;font:600 1rem Nunito,sans-serif;padding:14px 28px;border-radius:99px;cursor:pointer;box-shadow:0 8px 24px rgba(214,51,108,.35);transition:transform .2s}
+.btn:hover{transform:translateY(-2px) scale(1.03)}
+.btn:focus-visible,.h:focus-visible,.env:focus-visible{outline:3px solid var(--berry);outline-offset:3px}
+.float{position:absolute;bottom:-40px;color:var(--pink);opacity:.55;animation:up linear forwards;pointer-events:none;z-index:1}
+@keyframes up{to{transform:translateY(-115vh) rotate(40deg);opacity:0}}
+/* reasons */
+.hearts{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:10px;max-width:640px;margin:0 auto 26px}
+.h{aspect-ratio:1;border:2px solid var(--line);background:var(--card);border-radius:50%;color:var(--pink);font:600 .95rem Nunito;cursor:pointer;transition:.25s}
+.h:hover{transform:scale(1.12)}.h.on{background:var(--berry);color:#fff;border-color:var(--berry)}
+.reason{min-height:120px;max-width:560px;margin:auto;background:var(--card);border:2px dashed var(--pink);border-radius:26px;padding:26px;text-align:center;font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic;display:grid;place-items:center}
+.reason.pop{animation:pop .4s}@keyframes pop{from{transform:scale(.9);opacity:.3}}
+/* memories */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:34px 24px}
+.pol{background:var(--card);padding:12px 12px 18px;border-radius:6px;box-shadow:0 10px 30px rgba(214,51,108,.18);transform:rotate(var(--r));transition:.3s}
+.pol:hover{transform:rotate(0) scale(1.04)}
+.ph{display:grid;place-items:center;aspect-ratio:1;background:repeating-linear-gradient(45deg,var(--bg2),var(--bg2) 10px,var(--bg) 10px,var(--bg) 20px);color:var(--berry);cursor:pointer;text-align:center;font-size:.9rem;overflow:hidden;border-radius:3px}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph input{display:none}.ph b{font-size:2rem;display:block}
+.cap{font-family:'Dancing Script',cursive;font-size:1.4rem;text-align:center;margin-top:10px;color:var(--berry);outline:0}
+/* letters */
+.letters{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.env{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:0;text-align:left;cursor:pointer;font:inherit;color:inherit;overflow:hidden}
+.env .top{padding:34px 20px;text-align:center;background:linear-gradient(135deg,var(--bg2),var(--card));font-size:2.6rem;color:var(--berry)}
+.env .top div{font:600 1.5rem 'Dancing Script',cursive}
+.env .body{max-height:0;overflow:hidden;transition:max-height .7s ease,padding .4s;padding:0 22px;font-family:'Cormorant Garamond',serif;font-size:1.25rem;line-height:1.55}
+.env.open .body{max-height:700px;padding:20px 22px 26px}
+/* wish */
+.wish{text-align:center}
+.cake{font-size:5rem;color:var(--berry);margin:10px 0}
+.flame{display:inline-block;color:#ff9d2e;animation:fl .5s infinite alternate}.out .flame{opacity:0;animation:none}
+@keyframes fl{to{transform:scale(1.2) rotate(6deg)}}
+footer{text-align:center;padding:60px 20px 90px;color:var(--soft)}
+footer .script{font-size:2.2rem;color:var(--berry)}
+.fixed{position:fixed;top:calc(env(safe-area-inset-top,0px) + 10px);right:12px;z-index:5;border:0;background:var(--card);color:var(--berry);width:42px;height:42px;border-radius:50%;cursor:pointer;box-shadow:0 4px 14px rgba(214,51,108,.25);font-size:1.1rem}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<button class="fixed" id="theme" aria-label="Toggle dark mode">☾</button>
+
+<section class="hero" id="top">
+  <div class="in">
+    <div class="hi script"><svg class="i" viewBox="0 0 24 24"><path id="hp" d="M12 21s-8-5.4-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.600-8 11-8 11z"/></svg> Happy Birthday <svg class="i" viewBox="0 0 24 24"><use href="#hp"/></svg></div>
+    <div class="big">31</div>
+    <h1 id="title">To our beautiful big sister</h1>
+    <p>Everything on this page is for you, the first heart of our family, and the one we have loved the longest.</p>
+    <button class="btn" id="burst">Open your gift</button>
+  </div>
+</section>
+
+<section id="reasons">
+  <h2>31 reasons we love you</h2>
+  <p class="sub">One for every year. Tap each heart.</p>
+  <div class="hearts" id="hearts"></div>
+  <div class="reason" id="reason">Tap a heart to read why you are so loved.</div>
+</section>
+
+<section id="memories">
+  <h2>Our memories</h2>
+  <p class="sub">Tap a frame to add your photo. Tap the handwriting to change the words.</p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="letters">
+  <h2>Letters for you</h2>
+  <p class="sub">Open each envelope slowly.</p>
+  <div class="letters" id="lettersBox"></div>
+</section>
+
+<section class="wish" id="wish">
+  <h2>Make a wish</h2>
+  <div class="cake" id="cake"><span class="flame">🕯</span><br>🎂</div>
+  <p class="sub">Close your eyes, think of something wonderful, then blow out the candle.</p>
+  <button class="btn" id="blow">Blow out the candle</button>
+</section>
+
+<footer>
+  <div class="script">We love you more than words</div>
+  <p>Happy 31st birthday. You are our heart, our home, our forever sister.</p>
+</footer>
+
+<script>
+/* ===== EDIT ME ===== */
+const TITLE = "To our beautiful big sister";           // add her name here
+const REASONS = [
+"You were the first person who ever took care of us.","Your laugh makes any room feel warmer.","You always know when something is wrong.","You are braver than you think.",
+"You gave the best advice, even when we did not want it.","Your hugs fix things.","You stayed when it was hard.","You make ordinary days feel special.",
+"Your kindness is never for show.","You protected us, always.","You remember the little things.","You are beautiful inside and out.",
+"You taught us how to be strong.","You never gave up on us.","Your voice feels like home.","You know how to celebrate everyone else.",
+"You are our oldest friend.","You can make us laugh until we cry.","You carry so much and still smile.","You forgive so generously.",
+"Your heart is huge.","You believe in us before we believe in ourselves.","You are the glue of this family.","Your style, your grace, your way.",
+"You make us want to be better.","You are generous with your time.","You are the best sister we could ask for.","Every memory is better with you in it.",
+"You deserve every good thing.","We are so proud of who you are.","You are loved. Always. Beyond measure."];
+const MEMS = [["Where it all began","-3deg"],["Silly us","2deg"],["Our favourite trip","-2deg"],["A day we never forget","3deg"],["Just us","-3deg"],["Family forever","2deg"]];
+const LETTERS = [
+ ["From your little sister/brother","Dear sister, you were always the one who held my hand when I was scared. Thank you for every story, every secret, every fight we laughed about afterwards. Whatever I become, a big part of it is you. I love you so much."],
+ ["From all of us","To the heart of our family: today we celebrate you. Thirty-one years of love, strength and grace. You deserve a life as beautiful as the way you treat us. Happy birthday, our darling."],
+ ["A promise","I promise to always be there, to answer your calls, to laugh at your jokes, and to cheer louder than anyone for you. You are never alone. You have us, forever."]];
+/* ===================== */
+const $=s=>document.querySelector(s);
+const heart='<svg class="i" viewBox="0 0 24 24"><path d="M12 21s-8-5.4-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.600-8 11-8 11z"/></svg>';
+$('#title').textContent=TITLE;
+
+/* floating hearts */
+const hero=$('.hero');
+function floatHeart(){const e=document.createElement('span');e.className='float';e.innerHTML=heart;
+ e.style.left=Math.random()*100+'%';e.style.fontSize=10+Math.random()*30+'px';
+ e.style.animationDuration=6+Math.random()*7+'s';hero.appendChild(e);setTimeout(()=>e.remove(),13000)}
+setInterval(floatHeart,500);for(let i=0;i<8;i++)floatHeart();
+
+/* burst of love */
+function burst(n=50){for(let i=0;i<n;i++){const e=document.createElement('span');e.textContent=['💖','🌸','💗','✨','🎀','💕'][i%6];
+ Object.assign(e.style,{position:'fixed',left:'50%',top:'55%',fontSize:12+Math.random()*22+'px',zIndex:9,pointerEvents:'none',transition:'transform 1.6s cubic-bezier(.1,.7,.3,1),opacity 1.6s'});
+ document.body.appendChild(e);const a=Math.random()*6.28,d=120+Math.random()*320;
+ requestAnimationFrame(()=>{e.style.transform=`translate(${Math.cos(a)*d}px,${Math.sin(a)*d+200}px) rotate(${Math.random()*360}deg)`;e.style.opacity=0});
+ setTimeout(()=>e.remove(),1700)}}
+$('#burst').onclick=()=>{burst(70);$('#reasons').scrollIntoView({behavior:'smooth'})};
+
+/* 31 reasons */
+const hb=$('#hearts'),rs=$('#reason');
+REASONS.forEach((t,i)=>{const b=document.createElement('button');b.className='h';b.textContent=i+1;b.setAttribute('aria-label','Reason '+(i+1));
+ b.onclick=()=>{document.querySelectorAll('.h.on').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+  rs.textContent=t;rs.classList.remove('pop');void rs.offsetWidth;rs.classList.add('pop')};hb.appendChild(b)});
+
+/* memories */
+MEMS.forEach(([c,r])=>{const d=document.createElement('div');d.className='pol';d.style.setProperty('--r',r);
+ d.innerHTML=`<label class="ph"><span><b>📷</b>Add photo</span><input type="file" accept="image/*"></label><div class="cap" contenteditable="true" spellcheck="false">${c}</div>`;
+ d.querySelector('input').onchange=e=>{const f=e.target.files[0];if(!f)return;const img=new Image();img.alt=c;img.src=URL.createObjectURL(f);
+  const ph=d.querySelector('.ph');ph.querySelector('span').replaceWith(img)};grid.appendChild(d)});
+
+/* letters */
+LETTERS.forEach(([t,b])=>{const e=document.createElement('button');e.className='env';
+ e.innerHTML=`<div class="top">💌<div>${t}</div></div><div class="body">${b}</div>`;
+ e.onclick=()=>{e.classList.toggle('open');if(e.classList.contains('open'))burst(14)};lettersBox.appendChild(e)});
+
+/* wish */
+$('#blow').onclick=()=>{$('#cake').classList.add('out');burst(90);$('#blow').textContent='May every wish come true'};
+
+/* theme */
+$('#theme').onclick=()=>{const d=document.documentElement,dark=getComputedStyle(d).colorScheme==='dark';
+ d.dataset.theme=dark?'light':'dark';$('#theme').textContent=dark?'☾':'☀'};
+</script>
+</body>
+</html>
