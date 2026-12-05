@@ -110,7 +110,7 @@ footer .script{font-size:2.2rem;color:var(--berry)}
 
 <script>
 /* ===== EDIT ME ===== */
-const TITLE = "To our beautiful big sister";           // add her name here
+const TITLE = "To our beautiful Soumia";           // add her name here
 const REASONS = [
 "You were the first person who ever took care of us.","Your laugh makes any room feel warmer.","You always know when something is wrong.","You are braver than you think.",
 "You gave the best advice, even when we did not want it.","Your hugs fix things.","You stayed when it was hard.","You make ordinary days feel special.",
@@ -120,9 +120,10 @@ const REASONS = [
 "Your heart is huge.","You believe in us before we believe in ourselves.","You are the glue of this family.","Your style, your grace, your way.",
 "You make us want to be better.","You are generous with your time.","You are the best sister we could ask for.","Every memory is better with you in it.",
 "You deserve every good thing.","We are so proud of who you are.","You are loved. Always. Beyond measure."];
-const MEMS = [["Where it all began","-3deg"],["Silly us","2deg"],["Our favourite trip","-2deg"],["A day we never forget","3deg"],["Just us","-3deg"],["Family forever","2deg"]];
+// [caption, tilt, photo path]. Put photos in an "images" folder and name them 1.jpg, 2.jpg ...
+const MEMS = [["Your wedding","-3deg","images/1.jpg"],["Baby soumia ","2deg","images/2.jpg"],["You're beautiful","-2deg","images/3.jpg"],["With younes","3deg","images/4.jpg"],["with youcef","-3deg","images/5.jpg"],];
 const LETTERS = [
- ["From your little sister/brother","Dear sister, you were always the one who held my hand when I was scared. Thank you for every story, every secret, every fight we laughed about afterwards. Whatever I become, a big part of it is you. I love you so much."],
+ ["From your  sister kaouter","Dear sister, you were always the one who held my hand when I was scared. Thank you for every story, every secret, every fight we laughed about afterwards. Whatever I become, a big part of it is you. I love you so much."],
  ["From all of us","To the heart of our family: today we celebrate you. Thirty-one years of love, strength and grace. You deserve a life as beautiful as the way you treat us. Happy birthday, our darling."],
  ["A promise","I promise to always be there, to answer your calls, to laugh at your jokes, and to cheer louder than anyone for you. You are never alone. You have us, forever."]];
 /* ===================== */
@@ -152,10 +153,11 @@ REASONS.forEach((t,i)=>{const b=document.createElement('button');b.className='h'
   rs.textContent=t;rs.classList.remove('pop');void rs.offsetWidth;rs.classList.add('pop')};hb.appendChild(b)});
 
 /* memories */
-MEMS.forEach(([c,r])=>{const d=document.createElement('div');d.className='pol';d.style.setProperty('--r',r);
+MEMS.forEach(([c,r,src])=>{const d=document.createElement('div');d.className='pol';d.style.setProperty('--r',r);
  d.innerHTML=`<label class="ph"><span><b>📷</b>Add photo</span><input type="file" accept="image/*"></label><div class="cap" contenteditable="true" spellcheck="false">${c}</div>`;
  d.querySelector('input').onchange=e=>{const f=e.target.files[0];if(!f)return;const img=new Image();img.alt=c;img.src=URL.createObjectURL(f);
-  const ph=d.querySelector('.ph');ph.querySelector('span').replaceWith(img)};grid.appendChild(d)});
+  const ph=d.querySelector('.ph');ph.querySelector('span').replaceWith(img)};if(src){const im=new Image();im.alt=c;im.onload=()=>d.querySelector('.ph span').replaceWith(im);im.src=src}
+ grid.appendChild(d)});
 
 /* letters */
 LETTERS.forEach(([t,b])=>{const e=document.createElement('button');e.className='env';
